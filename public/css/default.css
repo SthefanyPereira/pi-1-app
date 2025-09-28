@@ -1,4 +1,16 @@
 body {
-    font-family: sans-serif;
-    text-align: center;
+    background-color: #f3dabb;
 }
+
+.dropdown-menu {
+    background-color: #f3dabb;
+}
+
+.carousel {
+    background-color: #8c270b;
+}
+
+.carousel-item img{
+    margin: auto;
+}
+
